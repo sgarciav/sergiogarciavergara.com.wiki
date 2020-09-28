@@ -4,3 +4,4 @@ Since forks don't support issues apparently, here are the TODOs:
 - [ ] Complete Docker post.
 - [ ] Complete post about drawing box diagrams via LaTeX.
 - [ ] Learn how to use GitHub ages to host the website on the paid domain.
+- [ ] Find a better Docker icon since the current one is too large.
