@@ -1,7 +1,8 @@
 Since forks don't support issues apparently, here are the TODOs:
 - [x] Add more sections on the left underneath my name (e.g. Publications, About, etc)
     - [ ] Update with CSS to make them look pretty.
-    - [ ] Link each section to its corresponding page.
+    - [x] Link each section to its corresponding page.
+    - [ ] Fill out secondary pages.
 - [ ] Add "Powered by Jekyll and flexible-jelyll" comment at the bottom copyright tag.
 - [ ] Complete Docker post.
 - [ ] Complete post about drawing box diagrams via LaTeX.
