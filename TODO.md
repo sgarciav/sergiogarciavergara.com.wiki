@@ -7,7 +7,8 @@ Since forks don't support issues apparently, here are the TODOs:
 - [x] Add "Powered by Jekyll and flexible-jelyll" comment at the bottom copyright tag.
 - [ ] Complete Docker post.
 - [ ] Complete post about drawing box diagrams via LaTeX.
-- [ ] Learn how to use GitHub ages to host the website on the paid domain.
+- [ ] Learn how to use GitHub pages to host the website on the paid domain.
 - [ ] Find a better Docker icon since the current one is too large.
-- [ ] Choose better font for the author name (bigger). Also, the posts link doesn't extend all the way to the right so may makes sense to expand the sidebar width at the left.
+- [ ] Choose better font for the author name (bigger).
+- [x] The posts links don't extend all the way to the right so expand the sidebar width at the left.
 - [ ] Add a search functionality.
