@@ -8,8 +8,11 @@ Since forks don't support issues apparently, here are the TODOs:
 - [ ] Complete Docker post.
 - [ ] Complete post about drawing box diagrams via LaTeX.
 - [ ] Learn how to use GitHub pages to host the website on the paid domain.
+    - [ ] Learn how to disable the page if needed (e.g. "Under Construction" message).
 - [ ] Find a better Docker icon since the current one is too large.
-- [ ] Choose better font for the author name (bigger).
+- [ ] Replace the LaTeX icon with one of a diagram you create.
+- [x] Choose better font for the author name (bigger).
 - [x] The posts links don't extend all the way to the right so expand the sidebar width at the left.
 - [ ] Add a search functionality.
 - [ ] Choose better font for text in posts. Something bigger.
+- [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
