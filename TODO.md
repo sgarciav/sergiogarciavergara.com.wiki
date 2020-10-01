@@ -4,7 +4,7 @@ Since forks don't support issues apparently, here are the TODOs:
     - [x] Link each section to its corresponding page.
     - [ ] Fill out secondary pages.
     - [ ] Make sure that all secondary pages also have the left sidebar.
-- [ ] Add "Powered by Jekyll and flexible-jelyll" comment at the bottom copyright tag.
+- [x] Add "Powered by Jekyll and flexible-jelyll" comment at the bottom copyright tag.
 - [ ] Complete Docker post.
 - [ ] Complete post about drawing box diagrams via LaTeX.
 - [ ] Learn how to use GitHub ages to host the website on the paid domain.
