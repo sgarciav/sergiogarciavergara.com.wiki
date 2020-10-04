@@ -14,5 +14,5 @@ Since forks don't support issues apparently, here are the TODOs:
 - [x] Choose better font for the author name (bigger).
 - [x] The posts links don't extend all the way to the right so expand the sidebar width at the left.
 - [ ] Add a search functionality.
-- [ ] Choose better font for text in posts. Something bigger.
+- [x] Choose better font for text in posts. Something bigger.
 - [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
