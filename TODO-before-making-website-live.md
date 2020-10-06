@@ -22,3 +22,4 @@ Since forks don't support issues apparently, here are the TODOs:
     - [ ] Patents
     - [ ] Projects?
     - [ ] CV
+- [ ] Choose a better background color for main page. I don't like the beige.
