@@ -2,7 +2,6 @@ Since forks don't support issues apparently, here are the TODOs:
 - [x] Add more sections on the left underneath my name (e.g. Publications, About, etc)
     - [ ] Update with CSS to make them look pretty.
     - [x] Link each section to its corresponding page.
-    - [ ] Fill out secondary pages.
     - [ ] Make sure that all secondary pages also have the left sidebar.
 - [x] Add "Powered by Jekyll and flexible-jelyll" comment at the bottom copyright tag.
 - [x] Complete Docker post.
@@ -17,3 +16,8 @@ Since forks don't support issues apparently, here are the TODOs:
 - [x] Choose better font for text in posts. Something bigger.
 - [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
 - [ ] Author name should change just the the author image does when mouse hovers.
+- [ ] Fill out secondary links:
+    - [ ] About me
+    - [ ] Publications
+    - [ ] Patents
+    - [ ] Projects?
