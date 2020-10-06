@@ -21,3 +21,4 @@ Since forks don't support issues apparently, here are the TODOs:
     - [ ] Publications
     - [ ] Patents
     - [ ] Projects?
+    - [ ] CV
