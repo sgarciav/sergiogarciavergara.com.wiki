@@ -16,3 +16,4 @@ Since forks don't support issues apparently, here are the TODOs:
 - [ ] Add a search functionality.
 - [x] Choose better font for text in posts. Something bigger.
 - [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
+- [ ] Author name should change just the the author image does when mouse hovers.
