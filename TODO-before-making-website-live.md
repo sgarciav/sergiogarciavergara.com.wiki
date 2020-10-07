@@ -9,7 +9,6 @@ Since forks don't support issues apparently, here are the TODOs:
     - [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
     - [ ] Complete Docker post.
     - [ ] Complete post about drawing box diagrams via LaTeX.
-- [ ] Add border around author image
 - [ ] Fill out secondary links:
     - [ ] About me
     - [ ] Publications
@@ -21,6 +20,7 @@ Since forks don't support issues apparently, here are the TODOs:
 To think about:
 - [ ] Should we add icons to the posts?
 - [ ] Add a search functionality.
+- [ ] Should we add a border around author image?
 
 Completed:
 - [x] Choose a better background color for main page. I don't like the beige.
