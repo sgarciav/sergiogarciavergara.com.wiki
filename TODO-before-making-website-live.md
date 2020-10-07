@@ -16,6 +16,7 @@ Since forks don't support issues apparently, here are the TODOs:
     - [ ] Patents
     - [ ] Projects?
     - [ ] CV
+- [ ] Delay reaction to hover over both about section and link items.
 
 To think about:
 - [ ] Should we add icons to the posts?
