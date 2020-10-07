@@ -10,7 +10,6 @@ Since forks don't support issues apparently, here are the TODOs:
     - [ ] Complete Docker post.
     - [ ] Complete post about drawing box diagrams via LaTeX.
 - [ ] Add border around author image
-- [ ] Hover effect over complete about section - gray to full color
 - [ ] Fill out secondary links:
     - [ ] About me
     - [ ] Publications
@@ -28,3 +27,5 @@ Completed:
 - [x] The posts links don't extend all the way to the right so expand the sidebar width at the left.
 - [x] Choose better font for text in posts. Something bigger.
 - [x] Add "Powered by Jekyll and flexible-jelyll" comment at the bottom copyright tag.
+- [x] All of the about section is a link back to the home page.
+- [x] Hover effect over complete about section - gray to full color
