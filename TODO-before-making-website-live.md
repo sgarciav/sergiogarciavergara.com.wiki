@@ -1,10 +1,4 @@
 Since forks don't support issues apparently, here are the TODOs:
-- [x] Add more sections on the left underneath my name (e.g. Publications, About, etc)
-    - [x] Update with CSS to make them look pretty.
-    - [x] Link each section to its corresponding page.
-    - [ ] Make sure that all secondary pages also have the left sidebar.
-- [ ] Learn how to use GitHub pages to host the website on the paid domain.
-    - [ ] Learn how to disable the page if needed (e.g. "Under Construction" message).
 - [ ] Complete posts:
     - [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
     - [ ] Complete Docker post.
@@ -12,15 +6,15 @@ Since forks don't support issues apparently, here are the TODOs:
 - [ ] Fill out secondary links:
     - [ ] About me
     - [ ] Publications
-    - [ ] Patents
+    - [x] Patents
     - [ ] Projects?
     - [ ] CV
-- [ ] Delay reaction to hover over both about section and link items.
 
 To think about:
 - [ ] Should we add icons to the posts?
 - [ ] Add a search functionality.
 - [ ] Should we add a border around author image?
+- [ ] Delay reaction to hover over both about section and link items.
 
 Completed:
 - [x] Choose a better background color for main page. I don't like the beige.
@@ -30,3 +24,9 @@ Completed:
 - [x] Add "Powered by Jekyll and flexible-jelyll" comment at the bottom copyright tag.
 - [x] All of the about section is a link back to the home page.
 - [x] Hover effect over complete about section - gray to full color
+- [x] Add more sections on the left underneath my name (e.g. Publications, About, etc)
+    - [x] Update with CSS to make them look pretty.
+    - [x] Link each section to its corresponding page.
+    - [x] Make sure that all secondary pages also have the left sidebar.
+- [x] Learn how to use GitHub pages to host the website on the paid domain.
+    - [x] Learn how to disable the page if needed (e.g. "Under Construction" message).
