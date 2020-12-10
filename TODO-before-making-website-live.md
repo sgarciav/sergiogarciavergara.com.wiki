@@ -9,7 +9,10 @@ Since forks don't support issues apparently, here are the TODOs:
     - [x] Patents
     - [ ] Projects?
     - [ ] CV
-- [ ] Make it such that the "mailto" icon doesn't take user away from webpage.
+- [ ] Make it such that clicking on links doesn't take user away from webpage
+    - [ ] the "mailto" icon
+    - [ ] the article links in publications and patents
+- [ ] Hovering over the sidebar text should make the text even bolder.
 
 To think about:
 - [ ] Should we add icons to the posts?
