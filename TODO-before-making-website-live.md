@@ -1,26 +1,25 @@
-Since forks don't support issues apparently, here are the TODOs:
+Since forks don't support issues apparently, **here are the TODOs**:
 - [ ] Complete posts:
     - [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
     - [ ] Complete Docker post.
     - [ ] Complete post about drawing box diagrams via LaTeX.
 - [ ] Fill out secondary links:
     - [ ] About me
-    - [ ] Publications
+    - [x] Publications
     - [x] Patents
     - [ ] Projects?
     - [ ] CV
-- [ ] Make it such that clicking on links doesn't take user away from webpage
-    - [ ] the "mailto" icon
-    - [ ] the article links in publications and patents
 - [ ] Hovering over the sidebar text should make the text even bolder.
+- [ ] Make sure the social media buttons at the bottom of each post work as intended.
 
-To think about:
+**To think about**:
 - [ ] Should we add icons to the posts?
 - [ ] Add a search functionality.
 - [ ] Should we add a border around author image?
 - [ ] Delay reaction to hover over both about section and link items.
+- [ ] Should we add a discussion box at the bottom of each post? Would need to look at the original website. It has the needed code.
 
-Completed:
+**Completed**:
 - [x] Choose a better background color for main page. I don't like the beige.
 - [x] Choose better font for the author name (bigger).
 - [x] The posts links don't extend all the way to the right so expand the sidebar width at the left.
@@ -34,3 +33,6 @@ Completed:
     - [x] Make sure that all secondary pages also have the left sidebar.
 - [x] Learn how to use GitHub pages to host the website on the paid domain.
     - [x] Learn how to disable the page if needed (e.g. "Under Construction" message).
+- [x] Make it such that clicking on links doesn't take user away from webpage
+    - [x] the "mailto" icon
+    - [x] the article links in publications and patents
