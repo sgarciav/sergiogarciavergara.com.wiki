@@ -3,14 +3,10 @@ Since forks don't support issues apparently, **here are the TODOs**:
     - [ ] Update the dates in the posts (both in the post filename and the date specified inside the file).
     - [ ] Complete Docker post.
     - [ ] Complete post about drawing box diagrams via LaTeX.
-- [ ] Fill out secondary links:
-    - [ ] About me
-    - [x] Publications
-    - [x] Patents
-    - [ ] Projects?
-    - [ ] CV
 - [ ] Hovering over the sidebar text should make the text even bolder.
 - [ ] Make sure the social media buttons at the bottom of each post work as intended.
+- [ ] Learn how to host a file that people can download.
+- [ ] Update the font of the blocks of code in the posts.
 
 **To think about**:
 - [ ] Should we add icons to the posts?
@@ -18,6 +14,7 @@ Since forks don't support issues apparently, **here are the TODOs**:
 - [ ] Should we add a border around author image?
 - [ ] Delay reaction to hover over both about section and link items.
 - [ ] Should we add a discussion box at the bottom of each post? Would need to look at the original website. It has the needed code.
+- [ ] Maybe add a Projects sub-section. I guess this will depend how you organize your posts as you make progress.
 
 **Completed**:
 - [x] Choose a better background color for main page. I don't like the beige.
@@ -36,3 +33,7 @@ Since forks don't support issues apparently, **here are the TODOs**:
 - [x] Make it such that clicking on links doesn't take user away from webpage
     - [x] the "mailto" icon
     - [x] the article links in publications and patents
+- [x] Fill out secondary links:
+    - [x] About me
+    - [x] Publications
+    - [x] Patents
