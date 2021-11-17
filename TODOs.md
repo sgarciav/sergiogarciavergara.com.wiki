@@ -1,5 +1,4 @@
 Since forks don't support issues apparently, **here are the TODOs**:
-- [ ] Add analytics to see how many people visit your site.
 
 **To think about**:
 - [ ] Add a search functionality.
@@ -8,6 +7,7 @@ Since forks don't support issues apparently, **here are the TODOs**:
 - [ ] Add an icon to the browser tabs.
 
 **Completed**:
+- [x] Add analytics to see how many people visit your site.
 - [x] Choose a better background color for main page. I don't like the beige.
 - [x] Choose better font for the author name (bigger).
 - [x] The posts links don't extend all the way to the right so expand the sidebar width at the left.
