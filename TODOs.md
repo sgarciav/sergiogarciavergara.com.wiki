@@ -2,11 +2,11 @@ Since forks don't support issues apparently, **here are the TODOs**:
 
 **To think about**:
 - [ ] Add a search functionality.
-- [ ] Delay reaction to hover over both about section and link items.
-- [ ] Maybe add a Projects sub-section. I guess this will depend how you organize your posts as you make progress.
 - [ ] Add an icon to the browser tabs.
+- [ ] Consider moving the sidebar from the left to the top for better organization.
 
 **Completed**:
+- [x] Maybe add a Projects sub-section. I guess this will depend how you organize your posts as you make progress.
 - [x] Add analytics to see how many people visit your site.
 - [x] Choose a better background color for main page. I don't like the beige.
 - [x] Choose better font for the author name (bigger).
